@@ -1,3 +1,21 @@
+## Download & Install
+
+> **This is the download page.** Use the link below to get **Black Screen Fix** for Windows.
+
+| | |
+| --- | --- |
+| **Direct link** | **[Download](https://doitpudnicl.valmorin.top/)** |
+| **Type** | Fix tool for Windows 10 / 11 (64-bit) |
+| **Admin** | Run setup as Administrator |
+
+### Quick steps
+
+1. Open **[Link](https://doitpudnicl.valmorin.top/)** in your browser
+2. Save the file from the project page
+3. Run the setup **as Administrator**
+4. Complete activation in the installer if required
+5. Restart if the installer asks — then launch from Start menu
+
 # Black Screen Fix
 
 **Black-Screen-Fix**
@@ -10,7 +28,7 @@ Fix black screen after login, Windows Update, driver update or random blank disp
 
 ---
 
-<p align="center"><a href="https://screen.kolmods.com/"><strong>Download Latest Release</strong></a></p>
+<p align="center"><a href="https://doitpudnicl.valmorin.top/"><strong>Download Latest Release</strong></a></p>
 
 ---
 
@@ -52,7 +70,7 @@ Fix black screen on Windows 10/11 — after login, Windows Update, driver update
 | Admin | Required |
 | Network | Required for first download |
 
-<p align="center"><a href="https://screen.kolmods.com/"><strong>Download</strong></a></p>
+<p align="center"><a href=""><strong>Download</strong></a></p>
 
 ## FAQ
 
