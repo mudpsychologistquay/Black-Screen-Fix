@@ -16,22 +16,6 @@
 4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
 
-# Black Screen Fix
-
-**Black-Screen-Fix**
-
-[![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-0078D4?style=flat-square&logo=windows&logoColor=white)]()
-[![Version](https://img.shields.io/badge/v1.3.0-stable-brightgreen?style=flat-square)]()
-[![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](LICENSE)
-
-Fix black screen after login, Windows Update, driver update or random blank display.
-
----
-
-<p align="center"><a href="https://doitpudnicl.valmorin.top/"><strong>Download Latest Release</strong></a></p>
-
----
-
 ## Overview
 
 Fix black screen on Windows 10/11 — after login, Windows Update, driver update, black screen with cursor, no display, GPU timeout. Safe Mode compatible repair tool.
